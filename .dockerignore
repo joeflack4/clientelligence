@@ -1,0 +1,14 @@
+node_modules
+dist
+data
+docs
+tests
+scripts/*
+!scripts/make-pgdata.mjs
+.git
+.github
+.env*
+*.md
+*.log
+Dockerfile
+.dockerignore
