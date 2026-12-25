@@ -1,5 +1,15 @@
 # Clientelligence
 
+**Live:** https://jf4.dev/clientelligence (sign-in needed; the first visit after a quiet spell takes a few seconds). Board: https://jf4.dev/clientelligence-board
+
+![Client overview](docs/screenshots/overview.png)
+
+| A source, with the quotes that cite it | Ideas, scored |
+|---|---|
+| ![Source page](docs/screenshots/source.png) | ![Ideas](docs/screenshots/ideas.png) |
+
+Screenshots show the made-up demo client. More in [docs/screenshots](docs/screenshots).
+
 One place for everything known about a client, with the evidence behind every conclusion, that a person and agents can both read and write.
 
 Raw material (emails, web pages, documents, meeting notes) is stored with where it came from. On top of it sit facts, problems, ideas, demos, tasks, questions and briefs, each linked to the sources that support it. See [docs/design.md](docs/design.md).
@@ -89,3 +99,7 @@ The runtime service account needs access to the database secret. `APP_URL` is se
 ## Licence
 
 [MIT](LICENSE)
+
+## Agent skills
+
+[`skills/`](skills) holds three Claude Code skills: `clientelligence` (read and write), `clientelligence-ingest` (take in an email, its attachments and its links, with provenance) and `clientelligence-investigate` (from sources to facts, problems, ideas and a brief). Copy them into `~/.claude/skills/` to use them.
