@@ -1,9 +1,8 @@
-# Deploys to Google Cloud Run on every push to main. No Google key is stored: GitHub's short-lived token is exchanged for one.
+# Deploys main to Google Cloud Run. Started by hand, after Joe says yes (AGENTS.md): gh workflow run deploy.yml.
+# No Google key is stored: GitHub's short-lived token is exchanged for one.
 # ADMIN_PASSWORD_HASH and BOOTSTRAP_TOKEN_HASHES are GitHub secrets that hold hashes, never passwords or tokens.
 name: Deploy
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read

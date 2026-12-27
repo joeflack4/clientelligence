@@ -84,7 +84,7 @@ Tools: `list_clients`, `add_client`, `get_overview`, `search`, `list_sources`, `
 
 ## Deploy
 
-A push to `main` runs CI, then deploys to Google Cloud Run (service `clientelligence`, 0 to 1 instances, 512 MiB) with keyless GitHub Actions. The deploy is skipped until `GCP_PROJECT_ID` is set.
+`gh workflow run deploy.yml`, run by hand, tests `main` and deploys it to Google Cloud Run (service `clientelligence`, 0 to 1 instances, 512 MiB) with keyless GitHub Actions. The deploy is skipped until `GCP_PROJECT_ID` is set.
 
 | Kind | Name | Value |
 |---|---|---|
