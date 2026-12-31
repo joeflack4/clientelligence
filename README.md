@@ -103,3 +103,7 @@ The runtime service account needs access to the database secret. `APP_URL` is se
 ## Agent skills
 
 [`skills/`](skills) holds three Claude Code skills: `clientelligence` (read and write), `clientelligence-ingest` (take in an email, its attachments and its links, with provenance) and `clientelligence-investigate` (from sources to facts, problems, ideas and a brief). Copy them into `~/.claude/skills/` to use them.
+
+## Issues
+
+[Issues](https://github.com/joeflack4/clientelligence/issues). For Joe: the [board](https://jf4.dev/clientelligence-board), and the [private board](https://jf4.dev/clientelligence-private-board) with its [private repo](https://github.com/joeflack4/clientelligence-private) for security, accounts and hosting.
